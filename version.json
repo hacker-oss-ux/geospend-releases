@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "4.3",
-  "apkUrl": "https://github.com/hacker-oss-ux/geospend-releases/releases/download/v4.3/geospend-v4.3.apk",
-  "releaseNotes": "v4.3 External App Routing Bundle: Share GPay/PhonePe/Paytm payment screenshots directly into GeoSpend with OCR + 10-min dedup + 1-tap WhatsApp forwarding, share Google Maps/WhatsApp location pins to log or pin transactions, and tap .json/.geospend backup files to restore directly."
+  "versionCode": 11,
+  "versionName": "4.4",
+  "apkUrl": "https://github.com/hacker-oss-ux/geospend-releases/releases/download/v4.4/geospend-v4.4.apk",
+  "releaseNotes": "v4.4 Graphite & Mint Dark UI: Refined CRED/Revolut-inspired Graphite & Mint design system with tonal dark surfaces, Chalk primary CTAs, Mint accents for credits/GPS/Re-Pay, tabular currency numerals, and clean hairline cards across Map, Places, and Insights."
 }
