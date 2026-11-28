@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "4.8",
-  "apkUrl": "https://github.com/hacker-oss-ux/geospend-releases/releases/download/v4.8/geospend-v4.8.apk",
-  "releaseNotes": "v4.8 Master Human Engineering & Fluid Micro-Interactions: Added ergonomic swipe-to-bin and quick receipt/edit shortcuts on transaction cards, animated rolling balance ticker, Android 12+ hardware blur shaders on Liquid Glass navigation, high-definition skeleton shimmer loaders, and crisp haptic feedback on QR recognition."
+  "versionCode": 16,
+  "versionName": "4.9",
+  "apkUrl": "https://github.com/hacker-oss-ux/geospend-releases/releases/download/v4.9/geospend-v4.9.apk",
+  "releaseNotes": "v4.9 Pure Real-World Capture Feed: Removed all in-app test simulators, dummy templates, and manual technical configurations. All telemetry and auto-parsing now operate 100% silently in the background, presenting a pure live feed of verified real transactions."
 }
