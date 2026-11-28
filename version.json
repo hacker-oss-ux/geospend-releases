@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "5.0",
-  "apkUrl": "https://github.com/hacker-oss-ux/geospend-releases/releases/download/v5.0/geospend-v5.0.apk",
-  "releaseNotes": "v5.0 Background Lock-Screen & App-Switch Update Alerts: Suppresses disruptive status bar notifications while using the app, and reliably delivers high-priority lock-screen and status-bar alerts whenever you are in other apps or your device is locked."
+  "versionCode": 18,
+  "versionName": "5.1",
+  "apkUrl": "https://github.com/hacker-oss-ux/geospend-releases/releases/download/v5.1/geospend-v5.1.apk",
+  "releaseNotes": "v5.1 Live App Size Display & Storage Meter: Added a dynamic package & total storage size indicator in the About GeoSpend section and Cloud Update inspector displaying the current version's exact size in megabytes (MB)."
 }
