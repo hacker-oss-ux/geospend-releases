@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "4.6",
-  "apkUrl": "https://github.com/hacker-oss-ux/geospend-releases/releases/download/v4.6/geospend-v4.6.apk",
-  "releaseNotes": "v4.6 super.money & FamApp UPI Auto-Capture + Recently Deleted Bin: Added full QR scanner merchant auto-capture support for super.money, FamApp, Google Pay, and PhonePe with automated merchant name extraction. Implemented Recently Deleted Recycle Bin with 1-tap Restore and Permanent Purge controls."
+  "versionCode": 14,
+  "versionName": "4.7",
+  "apkUrl": "https://github.com/hacker-oss-ux/geospend-releases/releases/download/v4.7/geospend-v4.7.apk",
+  "releaseNotes": "v4.7 System Phone Update Notification + Master Human Engineering: Instant high-priority phone notifications when cloud OTA updates release with 1-tap direct update launch. Master editorial typography with prominent rupee integers & subdued decimal paise, tactile haptic feedback on actions, and liquid glass refinements."
 }
