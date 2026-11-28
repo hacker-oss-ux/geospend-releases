@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "4.4",
-  "apkUrl": "https://github.com/hacker-oss-ux/geospend-releases/releases/download/v4.4/geospend-v4.4.apk",
-  "releaseNotes": "v4.4 Graphite & Mint Dark UI: Refined CRED/Revolut-inspired Graphite & Mint design system with tonal dark surfaces, Chalk primary CTAs, Mint accents for credits/GPS/Re-Pay, tabular currency numerals, and clean hairline cards across Map, Places, and Insights."
+  "versionCode": 12,
+  "versionName": "4.5",
+  "apkUrl": "https://github.com/hacker-oss-ux/geospend-releases/releases/download/v4.5/geospend-v4.5.apk",
+  "releaseNotes": "v4.5 Liquid Glass Floating Navigation: Added iOS 26-style detached Liquid Glass navigation island with frosted graphite backdrop, specular rim highlights, dynamic expanding active pill, tactile haptics, and instant navigation between Map, Places, Auto-SMS, Locality, and Insights."
 }
