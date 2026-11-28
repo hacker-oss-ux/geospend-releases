@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "4.5",
-  "apkUrl": "https://github.com/hacker-oss-ux/geospend-releases/releases/download/v4.5/geospend-v4.5.apk",
-  "releaseNotes": "v4.5 Liquid Glass Floating Navigation: Added iOS 26-style detached Liquid Glass navigation island with frosted graphite backdrop, specular rim highlights, dynamic expanding active pill, tactile haptics, and instant navigation between Map, Places, Auto-SMS, Locality, and Insights."
+  "versionCode": 13,
+  "versionName": "4.6",
+  "apkUrl": "https://github.com/hacker-oss-ux/geospend-releases/releases/download/v4.6/geospend-v4.6.apk",
+  "releaseNotes": "v4.6 super.money & FamApp UPI Auto-Capture + Recently Deleted Bin: Added full QR scanner merchant auto-capture support for super.money, FamApp, Google Pay, and PhonePe with automated merchant name extraction. Implemented Recently Deleted Recycle Bin with 1-tap Restore and Permanent Purge controls."
 }
