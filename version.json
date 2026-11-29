@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "5.2",
-  "apkUrl": "https://github.com/hacker-oss-ux/geospend-releases/releases/download/v5.2/geospend-v5.2.apk",
-  "releaseNotes": "v5.2 Crystal-Clear Navigation Bar & High-Performance Engine: Eradicated navbar blur rendering issue restoring razor-sharp icons, typography, and fluid active pill animations. Offloaded duplicate cleanup, DB purge, and dashboard computations to IO and Default background threads for zero-jank UI performance."
+  "versionCode": 20,
+  "versionName": "5.3",
+  "apkUrl": "https://github.com/hacker-oss-ux/geospend-releases/releases/download/v5.3/geospend-v5.3.apk",
+  "releaseNotes": "v5.3 Always-On Lock-Screen & Cross-App OTA Notifications: Delivers high-priority (VISIBILITY_PUBLIC, PRIORITY_MAX) update notifications directly to the lock screen when screen is off, and to the status bar immediately when hovering/using any other app (WhatsApp, Instagram, Chrome). Eager notification permissions on launch prevent silent OS drops on Android 13+."
 }
