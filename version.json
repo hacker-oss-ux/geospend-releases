@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "5.3",
-  "apkUrl": "https://github.com/hacker-oss-ux/geospend-releases/releases/download/v5.3/geospend-v5.3.apk",
-  "releaseNotes": "v5.3 Always-On Lock-Screen & Cross-App OTA Notifications: Delivers high-priority (VISIBILITY_PUBLIC, PRIORITY_MAX) update notifications directly to the lock screen when screen is off, and to the status bar immediately when hovering/using any other app (WhatsApp, Instagram, Chrome). Eager notification permissions on launch prevent silent OS drops on Android 13+."
+  "versionCode": 21,
+  "versionName": "5.4",
+  "apkUrl": "https://github.com/hacker-oss-ux/geospend-releases/releases/download/v5.4/geospend-v5.4.apk",
+  "releaseNotes": "v5.4 Obsidian & Royal Sapphire UI Refresh: Complete visual reskin replacing green accents with a sleek Obsidian dark slate and Royal Sapphire blue-silver design system across all screens, Liquid Glass navigation bar, interactive Leaflet/radar map pins, home screen widget, splash screen, and exported maps/PDFs — with zero changes to app logic."
 }
